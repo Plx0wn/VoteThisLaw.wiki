@@ -1,5 +1,11 @@
 # Bienvenue sur le Wiki!
 
-Vous trouverez ici les commandes et les permissions.
+## Les commandes et les permissions:
+
+[ Commandes ]-[       permissions       ]-[Utilité]
+[/vote      ]-[ aucune                  ]-[Liste les différentes commandes.]
+[/vote start]-[ permissions: vote.start ]-[ 
+
+
 
 
